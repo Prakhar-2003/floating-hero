@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Floating Hero Section – Legal Work Platform
 
-## Getting Started
+A pixel-inspired recreation of the “Legal Work Platform” hero section using **Next.js 16 (App Router)** and **Tailwind CSS**.
 
-First, run the development server:
+This project replicates a modern floating UI hero layout with animated cards, responsive design, and a light/dark theme toggle.
+
+---
+
+## 🚀 Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
+- Tailwind CSS v4
+- Lucide React (icons)
+
+---
+
+## ✨ Features
+
+- Responsive split layout (Text + Floating Cards)
+- Reusable `FloatingCard` component
+- Custom `PortalCard` variant
+- Smooth floating animation
+- Light / Dark theme toggle (Sun / Moon button)
+- Blurred decorative background cylinders
+- Clean typography hierarchy
+- Desktop-first pixel alignment
+
+---
+
+## 📁 Folder Structure
+
+```
+
+floating-hero/
+│
+├── app/
+│   ├── page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+│
+├── components/
+│   ├── FloatingCard.tsx
+│   ├── PortalCard.tsx
+│
+├── public/
+├── package.json
+└── README.md
+
+````
+
+---
+
+## 🖥️ Getting Started
+
+### 1️⃣ Install dependencies
+
+```bash
+npm install
+````
+
+### 2️⃣ Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎯 Design Highlights
 
-To learn more about Next.js, take a look at the following resources:
+* Floating cards positioned using absolute layout
+* Rotational transforms for organic layout feel
+* Tailwind utility-first styling
+* Controlled spacing for full-screen desktop layout
+* Pixel-adjusted heading and paragraph proportions
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌗 Theme Toggle
 
-## Deploy on Vercel
+The top-right icon switches between:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Light mode ☀️
+* Dark mode 🌙
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Theme state is handled using React state for predictable behavior.
+
+---
+
+## 📌 Assignment Objective
+
+Recreate the hero section design as closely as possible with:
+
+* Clean component architecture
+* Responsive layout
+* Proper spacing & typography
+* Reusable UI components
+* Visual polish
+
